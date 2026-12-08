@@ -1,0 +1,19 @@
+Actual / Predicted,freshapples,freshbanana,freshbittergroud,freshcapsicum,freshcucumber,freshokra,freshoranges,freshpotato,freshtomato,rottenapples,rottenbanana,rottenbittergroud,rottencapsicum,rottencucumber,rottenokra,rottenoranges,rottenpotato,rottentomato
+freshapples,306,0,0,0,0,0,1,0,0,7,0,0,0,0,0,0,0,0
+freshbanana,0,290,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0
+freshbittergroud,0,0,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+freshcapsicum,0,0,0,149,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+freshcucumber,0,0,0,0,69,2,0,0,0,0,0,0,0,4,0,0,0,0
+freshokra,0,0,0,0,5,87,0,0,0,0,0,0,0,1,3,0,0,0
+freshoranges,1,1,0,0,0,0,274,0,0,0,0,0,0,0,0,3,0,0
+freshpotato,0,0,0,0,0,0,0,72,0,0,0,0,0,2,0,0,7,0
+freshtomato,0,0,0,0,0,0,0,0,277,0,0,0,0,0,0,0,0,3
+rottenapples,11,0,0,0,0,0,0,0,0,428,1,0,0,0,0,2,0,0
+rottenbanana,0,0,0,0,0,0,0,0,0,0,414,0,0,0,0,0,0,0
+rottenbittergroud,0,0,0,0,0,0,0,0,0,0,0,55,0,0,0,0,0,0
+rottencapsicum,0,0,0,0,0,0,0,0,0,0,0,0,136,0,0,0,0,0
+rottencucumber,0,0,0,0,1,0,0,0,1,0,0,0,0,53,7,0,2,0
+rottenokra,0,0,0,0,1,8,0,0,0,0,0,0,0,6,36,0,1,0
+rottenoranges,3,0,0,0,0,0,10,0,0,11,0,0,0,0,0,276,0,1
+rottenpotato,0,0,0,0,0,0,0,7,1,1,0,0,0,0,1,0,111,0
+rottentomato,0,0,0,0,0,0,1,0,10,0,0,0,0,0,1,0,0,261

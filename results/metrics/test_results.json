@@ -1,0 +1,29 @@
+[
+    {
+        "experiment": "baseline",
+        "model": "custom_cnn",
+        "test_loss": 0.12941705132348294,
+        "accuracy": 0.9562841530054644,
+        "precision": 0.9175245916203836,
+        "recall": 0.9106872073313927,
+        "macro_f1": 0.9102219895736037
+    },
+    {
+        "experiment": "augmentation",
+        "model": "custom_cnn",
+        "test_loss": 0.20823706477310755,
+        "accuracy": 0.9226344549899339,
+        "precision": 0.880223175331738,
+        "recall": 0.8649851062685645,
+        "macro_f1": 0.8681354931831976
+    },
+    {
+        "experiment": "mobilenetv2",
+        "model": "mobilenetv2",
+        "test_loss": 0.14676813817260798,
+        "accuracy": 0.9617486338797814,
+        "precision": 0.9424030478271569,
+        "recall": 0.9401765516874898,
+        "macro_f1": 0.941093943800269
+    }
+]

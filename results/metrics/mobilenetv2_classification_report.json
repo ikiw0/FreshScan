@@ -1,0 +1,123 @@
+{
+    "freshapples": {
+        "precision": 0.9532710280373832,
+        "recall": 0.9745222929936306,
+        "f1-score": 0.9637795275590552,
+        "support": 314.0
+    },
+    "freshbanana": {
+        "precision": 0.9965635738831615,
+        "recall": 0.9830508474576272,
+        "f1-score": 0.9897610921501706,
+        "support": 295.0
+    },
+    "freshbittergroud": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 50.0
+    },
+    "freshcapsicum": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 149.0
+    },
+    "freshcucumber": {
+        "precision": 0.9078947368421053,
+        "recall": 0.92,
+        "f1-score": 0.9139072847682119,
+        "support": 75.0
+    },
+    "freshokra": {
+        "precision": 0.8969072164948454,
+        "recall": 0.90625,
+        "f1-score": 0.9015544041450777,
+        "support": 96.0
+    },
+    "freshoranges": {
+        "precision": 0.958041958041958,
+        "recall": 0.982078853046595,
+        "f1-score": 0.9699115044247788,
+        "support": 279.0
+    },
+    "freshpotato": {
+        "precision": 0.9113924050632911,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.9,
+        "support": 81.0
+    },
+    "freshtomato": {
+        "precision": 0.9584775086505191,
+        "recall": 0.9892857142857143,
+        "f1-score": 0.9736379613356766,
+        "support": 280.0
+    },
+    "rottenapples": {
+        "precision": 0.9574944071588367,
+        "recall": 0.9683257918552036,
+        "f1-score": 0.9628796400449944,
+        "support": 442.0
+    },
+    "rottenbanana": {
+        "precision": 0.9857142857142858,
+        "recall": 1.0,
+        "f1-score": 0.9928057553956835,
+        "support": 414.0
+    },
+    "rottenbittergroud": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 55.0
+    },
+    "rottencapsicum": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 136.0
+    },
+    "rottencucumber": {
+        "precision": 0.803030303030303,
+        "recall": 0.828125,
+        "f1-score": 0.8153846153846154,
+        "support": 64.0
+    },
+    "rottenokra": {
+        "precision": 0.75,
+        "recall": 0.6923076923076923,
+        "f1-score": 0.72,
+        "support": 52.0
+    },
+    "rottenoranges": {
+        "precision": 0.9822064056939501,
+        "recall": 0.9169435215946844,
+        "f1-score": 0.9484536082474226,
+        "support": 301.0
+    },
+    "rottenpotato": {
+        "precision": 0.9173553719008265,
+        "recall": 0.9173553719008265,
+        "f1-score": 0.9173553719008265,
+        "support": 121.0
+    },
+    "rottentomato": {
+        "precision": 0.9849056603773585,
+        "recall": 0.9560439560439561,
+        "f1-score": 0.9702602230483272,
+        "support": 273.0
+    },
+    "accuracy": 0.9617486338797814,
+    "macro avg": {
+        "precision": 0.9424030478271569,
+        "recall": 0.9401765516874898,
+        "f1-score": 0.941093943800269,
+        "support": 3477.0
+    },
+    "weighted avg": {
+        "precision": 0.9618102685397381,
+        "recall": 0.9617486338797814,
+        "f1-score": 0.9615838590436794,
+        "support": 3477.0
+    }
+}

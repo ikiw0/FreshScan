@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+.venv/
+venv/
+env/
+
+dataset/
+dataset_clean/
+
+models/checkpoints/*_latest.pth
+models/checkpoints/*_completed.json
+
+*.tmp
