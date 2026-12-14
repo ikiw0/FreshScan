@@ -45,10 +45,14 @@ class CustomCNN(nn.Module):
         return self.classifier(x)
 
 
-def create_mobilenetv2(num_classes=NUM_CLASSES):
-    model = models.mobilenet_v2(
-        weights=models.MobileNet_V2_Weights.DEFAULT
+def create_mobilenetv2(num_classes=NUM_CLASSES, pretrained=True):
+    weights = (
+        models.MobileNet_V2_Weights.DEFAULT
+        if pretrained
+        else None
     )
+
+    model = models.mobilenet_v2(weights=weights)
 
     for parameter in model.features.parameters():
         parameter.requires_grad = False
