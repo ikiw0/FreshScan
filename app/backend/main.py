@@ -1,4 +1,3 @@
-import sys
 from pathlib import Path
 from io import BytesIO
 
@@ -12,11 +11,6 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from torchvision import transforms
 
-
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-
-sys.path.insert(0, str(PROJECT_ROOT / "src"))
-
 from config import (
     CLASS_NAMES,
     IMAGE_SIZE,
@@ -27,19 +21,10 @@ from config import (
 from models import create_mobilenetv2
 
 
-CHECKPOINT_PATH = (
-    PROJECT_ROOT
-    / "models"
-    / "checkpoints"
-    / "mobilenetv2_best.pth"
-)
+BASE_DIR = Path(__file__).resolve().parent
+CHECKPOINT_PATH = BASE_DIR / "checkpoints" / "mobilenetv2_best.pth"
 
-if torch.cuda.is_available():
-    DEVICE = torch.device("cuda")
-elif torch.backends.mps.is_available():
-    DEVICE = torch.device("mps")
-else:
-    DEVICE = torch.device("cpu")
+DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 CONFIDENCE_THRESHOLD = 60.0
 MAX_FILE_SIZE = 10 * 1024 * 1024
@@ -50,20 +35,19 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://127.0.0.1:5173"
+        "http://127.0.0.1:5173",
+        "https://fresh-scan-tau.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-
 preprocess = transforms.Compose([
     transforms.Resize((IMAGE_SIZE, IMAGE_SIZE)),
     transforms.ToTensor(),
     transforms.Normalize(IMAGENET_MEAN, IMAGENET_STD)
 ])
-
 
 PRODUCT_NAMES = {
     "apples": "Apple",
@@ -143,7 +127,7 @@ async def predict(file: UploadFile = File(...)):
         )
 
     try:
-        image_bytes = await file.read()
+        image_bytes = await file.read(MAX_FILE_SIZE + 1)
 
         if len(image_bytes) > MAX_FILE_SIZE:
             raise HTTPException(
