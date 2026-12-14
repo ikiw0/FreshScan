@@ -1,0 +1,187 @@
+
+/* ABOUT PAGE */
+
+.about-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #fafaf7;
+  color: #244b38;
+  padding: 0 8%;
+  box-sizing: border-box;
+}
+
+/* HERO SECTION */
+
+.about-hero {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 110px 0 90px;
+}
+
+.section-label {
+  display: block;
+  color: #718b76;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.about-hero h1 {
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -2px;
+  margin: 0 0 28px;
+}
+
+.about-hero h1 span {
+  color: #729477;
+}
+
+.about-hero p,
+.about-section p {
+  color: #68736a;
+  font-size: 16px;
+  line-height: 1.9;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* GENERAL SECTIONS */
+
+.about-section {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 65px 0;
+  border-top: 1px solid #e3e7df;
+}
+
+.about-section h2 {
+  font-size: clamp(27px, 4vw, 38px);
+  line-height: 1.3;
+  letter-spacing: -0.8px;
+  font-weight: 600;
+  margin: 0 0 22px;
+}
+
+.about-section p {
+  margin-bottom: 18px;
+}
+
+.about-section p:last-of-type {
+  margin-bottom: 0;
+}
+
+.about-section strong {
+  color: #244b38;
+  font-weight: 600;
+}
+
+/* TEAM SECTION */
+
+.team-section {
+  padding-bottom: 85px;
+}
+
+.team-list {
+  margin-top: 48px;
+}
+
+.team-list h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 18px;
+  color: #244b38;
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 17px 0;
+  border-bottom: 1px solid #e3e7df;
+  transition: padding-left 0.25s ease;
+}
+
+.team-member:hover {
+  padding-left: 8px;
+}
+
+.team-number {
+  color: #91a494;
+  font-size: 12px;
+  font-weight: 600;
+  min-width: 20px;
+}
+
+.team-name {
+  color: #244b38;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* FOOTER */
+
+.about-footer {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 30px 0;
+  border-top: 1px solid #e3e7df;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.about-footer span {
+  color: #244b38;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.about-footer p {
+  color: #879187;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .about-page {
+    padding: 0 7%;
+  }
+
+  .about-hero {
+    padding: 75px 0 65px;
+  }
+
+  .about-hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .about-section {
+    padding: 50px 0;
+  }
+
+  .about-hero p,
+  .about-section p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .about-section h2 {
+    font-size: 28px;
+  }
+
+  .team-name {
+    font-size: 14px;
+  }
+
+  .about-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

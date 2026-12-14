@@ -1,0 +1,178 @@
+
+.how-to-use {
+  min-height: 100vh;
+  background-color: #fafaf7;
+  color: #244b38;
+  padding: 72px 24px 96px;
+}
+
+.how-to-use section {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* Intro */
+
+.guide-intro {
+  padding: 40px 0 48px;
+  border-bottom: 1px solid #dde2d8;
+}
+
+.guide-label {
+  display: inline-block;
+  color: #729477;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.guide-intro h1 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  margin: 0 0 18px;
+}
+
+.guide-intro p,
+.supported-description,
+.guide-ending p {
+  color: #68736a;
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 580px;
+  margin: 0;
+}
+
+/* Steps */
+
+.guide-steps {
+  padding: 24px 0;
+  border-bottom: 1px solid #dde2d8;
+}
+
+.guide-step {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 20px;
+  padding: 28px 0;
+}
+
+.step-number {
+  color: #729477;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding-top: 5px;
+}
+
+.step-content h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.step-content p {
+  color: #68736a;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  max-width: 620px;
+  margin: 0;
+}
+
+/* Supported Food */
+
+.supported-section {
+  padding: 64px 0;
+  border-bottom: 1px solid #dde2d8;
+}
+
+.supported-section h2,
+.guide-ending h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  margin: 0 0 12px;
+}
+
+.supported-description {
+  margin-bottom: 28px;
+}
+
+.food-list {
+  border-top: 1px solid #e3e7df;
+}
+
+.food-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 17px 0;
+  border-bottom: 1px solid #e3e7df;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.food-status {
+  color: #729477;
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.supported-note {
+  color: #879187;
+  font-size: 0.82rem;
+  line-height: 1.7;
+  margin: 22px 0 0;
+}
+
+/* Ending */
+
+.guide-ending {
+  padding: 48px 0 0;
+}
+
+.guide-ending h2 {
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .how-to-use {
+    padding: 40px 22px 72px;
+  }
+
+  .guide-intro {
+    padding: 28px 0 36px;
+  }
+
+  .guide-step {
+    grid-template-columns: 38px 1fr;
+    gap: 12px;
+    padding: 24px 0;
+  }
+
+  .step-content h2 {
+    font-size: 1.15rem;
+  }
+
+  .supported-section {
+    padding: 48px 0;
+  }
+
+  .supported-section h2,
+  .guide-ending h2 {
+    font-size: 1.5rem;
+  }
+
+  .food-item {
+    font-size: 0.9rem;
+  }
+
+  .food-status {
+    font-size: 0.78rem;
+  }
+}
