@@ -45,10 +45,14 @@ class CustomCNN(nn.Module):
         return self.classifier(x)
 
 
-def create_mobilenetv2(num_classes=NUM_CLASSES):
-    model = models.mobilenet_v2(
-        weights=models.MobileNet_V2_Weights.DEFAULT
+def create_mobilenetv2(num_classes=NUM_CLASSES, pretrained=True):
+    weights = (
+        models.MobileNet_V2_Weights.DEFAULT
+        if pretrained
+        else None
     )
+
+    model = models.mobilenet_v2(weights=weights)
 
     for parameter in model.features.parameters():
         parameter.requires_grad = False
@@ -62,6 +66,7 @@ def create_mobilenetv2(num_classes=NUM_CLASSES):
 def create_model(model_name):
     if model_name == "custom_cnn":
         return CustomCNN()
+
     if model_name == "mobilenetv2":
         return create_mobilenetv2()
 
@@ -72,11 +77,15 @@ if __name__ == "__main__":
     import torch
     from config import DEVICE, IMAGE_SIZE
 
-    sample = torch.randn(2, 3, IMAGE_SIZE, IMAGE_SIZE).to(DEVICE)
+    sample = torch.randn(
+        2, 3, IMAGE_SIZE, IMAGE_SIZE
+    ).to(DEVICE)
 
     for name in ["custom_cnn", "mobilenetv2"]:
         model = create_model(name).to(DEVICE)
         model.eval()
+
         with torch.inference_mode():
             output = model(sample)
+
         print(f"{name}: {tuple(output.shape)}")
